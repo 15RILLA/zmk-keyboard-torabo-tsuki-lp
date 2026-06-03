@@ -42,7 +42,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans     &trans     &trans     &trans  &trans     &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &kp RC(X)  &kp RC(C)  &kp RC(V)  &trans  &trans     &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mkp LCLK  &mkp RCLK  &trans  &kp RC(Z)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &mkp MB4   &mkp MB5   &trans  &kp RC(Y)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MCLK  &mkp MB4   &mkp MB5   &trans  &kp RC(Y)  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans     &trans  &none      &trans
             >;
         };
@@ -59,11 +59,11 @@
 
         ArrowsAndSpecialCharacters {
             bindings = <
-&trans  &trans     &trans  &trans  &trans  &trans                  &trans    &trans    &kp PAGE_UP    &trans     &trans   &trans
-&trans  &kp GRAVE  &trans  &trans  &trans  &trans                  &trans    &trans    &kp UP_ARROW   &trans     &trans   &kp EQUAL
-&trans  &kp N1     &kp N2  &kp N3  &kp N4  &kp N5  &trans  &trans  &kp HOME  &kp LEFT  &kp DOWN       &kp RIGHT  &kp END  &kp RIGHT_BRACKET
-&trans  &kp N6     &kp N7  &kp N8  &kp N9  &kp N0  &trans  &trans  &trans    &trans    &kp PAGE_DOWN  &trans     &trans   &kp BACKSLASH
-&trans  &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans         &trans     &trans   &trans
+&trans  &trans  &trans        &trans        &trans        &trans                     &trans    &trans    &kp PAGE_UP    &trans     &trans   &trans
+&trans  &trans  &kp N7        &kp N8        &kp N9        &kp N0                     &trans    &trans    &kp UP_ARROW   &trans     &trans   &kp BACKSLASH
+&trans  &trans  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL  &trans  &trans  &kp HOME  &kp LEFT  &kp DOWN       &kp RIGHT  &kp END  &kp RIGHT_BRACKET
+&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans     &trans  &trans  &trans    &trans    &kp PAGE_DOWN  &trans     &trans   &kp GRAVE
+&trans  &trans  &trans        &trans        &trans        &trans     &trans  &trans  &trans    &trans    &trans         &trans     &trans   &trans
             >;
         };
 
